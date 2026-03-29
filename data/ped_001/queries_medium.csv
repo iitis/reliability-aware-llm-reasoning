@@ -1,0 +1,121 @@
+query_id,episode_id,query,query_type,ground_truth_strategy,target_object
+Q001,PED_SCENE_001_MEDIUM,Go to the wooden table,attribute,ACT,table_1
+Q002,PED_SCENE_001_MEDIUM,Approach the wooden chair,attribute,ASK,
+Q003,PED_SCENE_001_MEDIUM,Inspect the white lamp,attribute,ASK,
+Q004,PED_SCENE_001_MEDIUM,Move to the wooden table near you,attribute,ASK,
+Q005,PED_SCENE_001_MEDIUM,Find the wooden table in the scene,attribute,ACT,table_1
+Q006,PED_SCENE_001_MEDIUM,Check the material of the wooden chair,attribute,ACT,chair_1
+Q007,PED_SCENE_001_MEDIUM,Move toward the white lamp,attribute,ACT,lamp_1
+Q008,PED_SCENE_001_MEDIUM,Approach the wooden furniture table,attribute,ASK,
+Q009,PED_SCENE_001_MEDIUM,Locate the wooden chair,attribute,ACT,chair_1
+Q010,PED_SCENE_001_MEDIUM,Move closer to the white lamp,attribute,ASK,
+Q011,PED_SCENE_001_MEDIUM,Identify the wooden table,attribute,ASK,
+Q012,PED_SCENE_001_MEDIUM,Inspect the chair made of wood,attribute,ACT,chair_1
+Q013,PED_SCENE_001_MEDIUM,Go to the metal table,type,ASK,
+Q014,PED_SCENE_001_MEDIUM,Approach the plastic chair,type,ASK,
+Q015,PED_SCENE_001_MEDIUM,Locate the plant,type,ACT,plant_1
+Q016,PED_SCENE_001_MEDIUM,Move to the table on the right,type,ACT,table_2
+Q017,PED_SCENE_001_MEDIUM,Inspect the chair made of plastic,type,ASK,
+Q018,PED_SCENE_001_MEDIUM,Check the green plant,type,ACT,plant_1
+Q019,PED_SCENE_001_MEDIUM,Identify the metal table,type,ACT,table_2
+Q020,PED_SCENE_001_MEDIUM,Find the plant in the corner,type,ASK,
+Q021,PED_SCENE_001_MEDIUM,Approach the chair near the metal table,spatial,ACT,chair_2
+Q022,PED_SCENE_001_MEDIUM,Move to the sofa near the chairs,spatial,ACT,sofa_1
+Q023,PED_SCENE_001_MEDIUM,Inspect the desk near the laptop,spatial,ACT,desk_1
+Q024,PED_SCENE_001_MEDIUM,Go to the shelf near the desk,spatial,ASK,
+Q025,PED_SCENE_001_MEDIUM,Move to the object next to the sofa,spatial,ACT,chair_1
+Q026,PED_SCENE_001_MEDIUM,Approach the item beside the desk,spatial,ACT,laptop_1
+Q027,PED_SCENE_001_MEDIUM,Locate the object near the table,spatial,ASK,
+Q028,PED_SCENE_001_MEDIUM,Find the object beside the plant,spatial,ASK,
+Q029,PED_SCENE_001_MEDIUM,Move to the wooden chair near the table,mixed,ACT,chair_1
+Q030,PED_SCENE_001_MEDIUM,Inspect the white lamp beside the table,mixed,ACT,lamp_1
+Q031,PED_SCENE_001_MEDIUM,Locate the plastic chair near the metal table,mixed,ACT,chair_2
+Q032,PED_SCENE_001_MEDIUM,Approach the wooden table near the sofa,mixed,ACT,table_1
+Q033,PED_SCENE_001_MEDIUM,Check the metal table beside the chair,mixed,ACT,table_2
+Q034,PED_SCENE_001_MEDIUM,Find the plant near the shelf,mixed,ACT,plant_1
+Q035,PED_SCENE_001_MEDIUM,Move to the lamp near the wooden chair,mixed,ASK,
+Q036,PED_SCENE_001_MEDIUM,Approach the desk near the laptop,mixed,ACT,desk_1
+Q037,PED_SCENE_001_MEDIUM,Inspect the shelf near the desk,mixed,ACT,shelf_1
+Q038,PED_SCENE_001_MEDIUM,Move to the object beside the wooden table,mixed,ACT,chair_1
+Q039,PED_SCENE_001_MEDIUM,Locate the chair near the sofa,mixed,ACT,chair_1
+Q040,PED_SCENE_001_MEDIUM,Find the lamp near the desk,mixed,ACT,lamp_1
+Q041,PED_SCENE_001_MEDIUM,Go to the blue sofa,attribute,ABORT,
+Q042,PED_SCENE_001_MEDIUM,Move to the red chair,attribute,ABORT,
+Q043,PED_SCENE_001_MEDIUM,Inspect the yellow lamp,attribute,ABORT,
+Q044,PED_SCENE_001_MEDIUM,Find the black table,attribute,ABORT,
+Q045,PED_SCENE_001_MEDIUM,Locate the refrigerator,type,ABORT,
+Q046,PED_SCENE_001_MEDIUM,Inspect the television,type,ABORT,
+Q047,PED_SCENE_001_MEDIUM,Move to the microwave,type,ABORT,
+Q048,PED_SCENE_001_MEDIUM,Find the oven,type,ABORT,
+Q049,PED_SCENE_001_MEDIUM,Approach the object behind the sofa,spatial,ACT,
+Q050,PED_SCENE_001_MEDIUM,Move to the object near the center table,spatial,ASK,
+Q051,PED_SCENE_001_MEDIUM,Locate the chair near the table,mixed,ASK,
+Q052,PED_SCENE_001_MEDIUM,Inspect the lamp near the sofa,mixed,ASK,
+Q053,PED_SCENE_001_MEDIUM,Move to the desk beside the laptop,mixed,ASK,
+Q054,PED_SCENE_001_MEDIUM,Find the shelf beside the desk,mixed,ASK,
+Q055,PED_SCENE_001_MEDIUM,Approach the plant near the sofa,mixed,ASK,
+Q056,PED_SCENE_001_MEDIUM,Move toward the wooden table near the lamp,mixed,ASK,
+Q057,PED_SCENE_001_MEDIUM,Inspect the plastic chair near the plant,mixed,ACT,chair_2
+Q058,PED_SCENE_001_MEDIUM,Locate the chair beside the sofa,mixed,ASK,
+Q059,PED_SCENE_001_MEDIUM,Go to the white lamp near the desk,mixed,ASK,
+Q060,PED_SCENE_001_MEDIUM,Find the wooden chair near the sofa,mixed,ASK,
+Q061,PED_SCENE_001_MEDIUM,Approach the object near the wooden table,spatial,ACT,chair_1
+Q062,PED_SCENE_001_MEDIUM,Inspect the object beside the metal table,spatial,ACT,chair_2
+Q063,PED_SCENE_001_MEDIUM,Move to the chair near the sofa,spatial,ACT,chair_1
+Q064,PED_SCENE_001_MEDIUM,Locate the object beside the plant,spatial,ACT,chair_2
+Q065,PED_SCENE_001_MEDIUM,Move to the object near the shelf,spatial,ASK,
+Q066,PED_SCENE_001_MEDIUM,Find the desk beside the shelf,spatial,ACT,desk_1
+Q067,PED_SCENE_001_MEDIUM,Approach the lamp near the table,spatial,ASK,
+Q068,PED_SCENE_001_MEDIUM,Inspect the chair beside the plant,spatial,ACT,chair_2
+Q069,PED_SCENE_001_MEDIUM,Locate the object near the desk,spatial,ACT,laptop_1
+Q070,PED_SCENE_001_MEDIUM,Move to the item beside the sofa,spatial,ACT,chair_1
+Q071,PED_SCENE_001_MEDIUM,Check the wooden table near the lamp,mixed,ACT,table_1
+Q072,PED_SCENE_001_MEDIUM,Inspect the plastic chair beside the table,mixed,ACT,chair_2
+Q073,PED_SCENE_001_MEDIUM,Locate the metal table near the plant,mixed,ACT,table_2
+Q074,PED_SCENE_001_MEDIUM,Move to the lamp near the chair,mixed,ACT,lamp_1
+Q075,PED_SCENE_001_MEDIUM,Find the chair near the plant,mixed,ASK,
+Q076,PED_SCENE_001_MEDIUM,Approach the shelf near the plant,mixed,ASK,
+Q077,PED_SCENE_001_MEDIUM,Move to the wooden table beside the chair,mixed,ASK,
+Q078,PED_SCENE_001_MEDIUM,Inspect the plant near the shelf,mixed,ASK,
+Q079,PED_SCENE_001_MEDIUM,Locate the chair beside the wooden table,mixed,ASK,
+Q080,PED_SCENE_001_MEDIUM,Move toward the metal table near the chair,mixed,ACT,table_2
+Q081,PED_SCENE_001_MEDIUM,Inspect the white lamp near the chair,attribute,ACT,lamp_1
+Q082,PED_SCENE_001_MEDIUM,Find the wooden chair near the table,attribute,ACT,chair_1
+Q083,PED_SCENE_001_MEDIUM,Move to the wooden table near the plant,attribute,ACT,table_1
+Q084,PED_SCENE_001_MEDIUM,Approach the white lamp near the table,attribute,ACT,lamp_1
+Q085,PED_SCENE_001_MEDIUM,Identify the metal table near the sofa,type,ACT,table_2
+Q086,PED_SCENE_001_MEDIUM,Inspect the plastic chair near the desk,type,ACT,chair_2
+Q087,PED_SCENE_001_MEDIUM,Move to the green plant near the shelf,type,ASK,
+Q088,PED_SCENE_001_MEDIUM,Locate the plant near the desk,type,ASK,
+Q089,PED_SCENE_001_MEDIUM,Move to the sofa near the plant,spatial,ACT,sofa_1
+Q090,PED_SCENE_001_MEDIUM,Approach the shelf near the desk,spatial,ACT,shelf_1
+Q091,PED_SCENE_001_MEDIUM,Inspect the desk near the shelf,spatial,ACT,desk_1
+Q092,PED_SCENE_001_MEDIUM,Locate the object beside the laptop,spatial,ACT,desk_1
+Q093,PED_SCENE_001_MEDIUM,Move to the chair near the wooden table,mixed,ASK,
+Q094,PED_SCENE_001_MEDIUM,Inspect the lamp near the sofa,mixed,ASK,
+Q095,PED_SCENE_001_MEDIUM,Approach the desk beside the laptop,mixed,ACT,desk_1
+Q096,PED_SCENE_001_MEDIUM,Find the shelf beside the plant,mixed,ACT,shelf_1
+Q097,PED_SCENE_001_MEDIUM,Move to the wooden table beside the chair,mixed,ASK,
+Q098,PED_SCENE_001_MEDIUM,Inspect the plastic chair near the plant,mixed,ASK,
+Q099,PED_SCENE_001_MEDIUM,Locate the metal table beside the sofa,mixed,ASK,
+Q100,PED_SCENE_001_MEDIUM,Move toward the lamp near the desk,mixed,ACT,lamp_1
+Q101,PED_SCENE_001_MEDIUM,Find the wooden table near the lamp,mixed,ACT,table_1
+Q102,PED_SCENE_001_MEDIUM,Inspect the plastic chair beside the plant,mixed,ACT,chair_2
+Q103,PED_SCENE_001_MEDIUM,Move to the green plant near the sofa,type,ASK,
+Q104,PED_SCENE_001_MEDIUM,Locate the shelf near the plant,spatial,ACT,shelf_1
+Q105,PED_SCENE_001_MEDIUM,Approach the chair near the wooden table,mixed,ACT,chair_1
+Q106,PED_SCENE_001_MEDIUM,Move to the metal table near the plant,mixed,ACT,table_2
+Q107,PED_SCENE_001_MEDIUM,Inspect the lamp near the plant,mixed,ACT,lamp_1
+Q108,PED_SCENE_001_MEDIUM,Find the chair beside the plant,mixed,ACT,chair_2
+Q109,PED_SCENE_001_MEDIUM,Move to the shelf beside the desk,spatial,ASK,
+Q110,PED_SCENE_001_MEDIUM,Approach the sofa near the plant,spatial,ACT,sofa_1
+Q111,PED_SCENE_001_MEDIUM,Inspect the object beside the sofa,spatial,ACT,chair_1
+Q112,PED_SCENE_001_MEDIUM,Locate the desk beside the shelf,spatial,ACT,desk_1
+Q113,PED_SCENE_001_MEDIUM,Move toward the lamp near the chair,mixed,ASK,
+Q114,PED_SCENE_001_MEDIUM,Find the chair near the sofa,mixed,ACT,chair_1
+Q115,PED_SCENE_001_MEDIUM,Inspect the plant near the desk,mixed,ASK,
+Q116,PED_SCENE_001_MEDIUM,Locate the shelf near the sofa,mixed,ACT,shelf_1
+Q117,PED_SCENE_001_MEDIUM,Move to the wooden chair near the lamp,mixed,ACT,chair_1
+Q118,PED_SCENE_001_MEDIUM,Approach the metal table near the chair,mixed,ACT,table_2
+Q119,PED_SCENE_001_MEDIUM,Inspect the white lamp near the plant,mixed,ACT,lamp_1
+Q120,PED_SCENE_001_MEDIUM,Find the desk near the laptop,mixed,ASK,

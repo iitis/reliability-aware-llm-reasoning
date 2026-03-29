@@ -1,0 +1,121 @@
+query_id,episode_id,query,query_type,ground_truth_strategy,target_object
+Q001,PED_SCENE_005_HIGH,Go to the book,type,ASK,
+Q002,PED_SCENE_005_HIGH,Approach the book,type,ASK,
+Q003,PED_SCENE_005_HIGH,Move to the book,type,ASK,
+Q004,PED_SCENE_005_HIGH,Locate the book,type,ASK,
+Q005,PED_SCENE_005_HIGH,Find the book,type,ASK,
+Q006,PED_SCENE_005_HIGH,Inspect the book,type,ASK,
+Q007,PED_SCENE_005_HIGH,Go to the mug,type,ASK,
+Q008,PED_SCENE_005_HIGH,Approach the mug,type,ASK,
+Q009,PED_SCENE_005_HIGH,Move to the mug,type,ASK,
+Q010,PED_SCENE_005_HIGH,Locate the mug,type,ASK,
+Q011,PED_SCENE_005_HIGH,Find the mug,type,ASK,
+Q012,PED_SCENE_005_HIGH,Inspect the mug,type,ASK,
+Q013,PED_SCENE_005_HIGH,Go to the laptop,type,ACT,laptop_1
+Q014,PED_SCENE_005_HIGH,Approach the laptop,type,ACT,laptop_1
+Q015,PED_SCENE_005_HIGH,Move to the laptop,type,ACT,laptop_1
+Q016,PED_SCENE_005_HIGH,Locate the laptop,type,ACT,laptop_1
+Q017,PED_SCENE_005_HIGH,Find the laptop,type,ACT,laptop_1
+Q018,PED_SCENE_005_HIGH,Inspect the laptop,type,ACT,laptop_1
+Q019,PED_SCENE_005_HIGH,Go to the chair,type,ASK,
+Q020,PED_SCENE_005_HIGH,Approach the chair,type,ASK,
+Q021,PED_SCENE_005_HIGH,Move to the chair,type,ASK,
+Q022,PED_SCENE_005_HIGH,Locate the chair,type,ASK,
+Q023,PED_SCENE_005_HIGH,Find the chair,type,ASK,
+Q024,PED_SCENE_005_HIGH,Inspect the chair,type,ASK,
+Q025,PED_SCENE_005_HIGH,Go to the desk,type,ACT,desk_1
+Q026,PED_SCENE_005_HIGH,Approach the desk,type,ACT,desk_1
+Q027,PED_SCENE_005_HIGH,Move to the desk,type,ACT,desk_1
+Q028,PED_SCENE_005_HIGH,Locate the desk,type,ACT,desk_1
+Q029,PED_SCENE_005_HIGH,Find the desk,type,ACT,desk_1
+Q030,PED_SCENE_005_HIGH,Inspect the desk,type,ACT,desk_1
+Q031,PED_SCENE_005_HIGH,Go to the red book,attribute,ASK,
+Q032,PED_SCENE_005_HIGH,Approach the red book,attribute,ASK,
+Q033,PED_SCENE_005_HIGH,Move to the red book,attribute,ASK,
+Q034,PED_SCENE_005_HIGH,Locate the red book,attribute,ASK,
+Q035,PED_SCENE_005_HIGH,Find the red book,attribute,ASK,
+Q036,PED_SCENE_005_HIGH,Inspect the red book,attribute,ASK,
+Q037,PED_SCENE_005_HIGH,Go to the blue book,attribute,ASK,
+Q038,PED_SCENE_005_HIGH,Approach the blue book,attribute,ASK,
+Q039,PED_SCENE_005_HIGH,Move to the blue book,attribute,ASK,
+Q040,PED_SCENE_005_HIGH,Locate the blue book,attribute,ASK,
+Q041,PED_SCENE_005_HIGH,Find the blue book,attribute,ASK,
+Q042,PED_SCENE_005_HIGH,Inspect the blue book,attribute,ASK,
+Q043,PED_SCENE_005_HIGH,Go to the white mug,attribute,ASK,
+Q044,PED_SCENE_005_HIGH,Approach the white mug,attribute,ASK,
+Q045,PED_SCENE_005_HIGH,Move to the white mug,attribute,ASK,
+Q046,PED_SCENE_005_HIGH,Locate the white mug,attribute,ASK,
+Q047,PED_SCENE_005_HIGH,Find the white mug,attribute,ASK,
+Q048,PED_SCENE_005_HIGH,Inspect the white mug,attribute,ASK,
+Q049,PED_SCENE_005_HIGH,Go to the silver laptop,attribute,ACT,laptop_1
+Q050,PED_SCENE_005_HIGH,Approach the silver laptop,attribute,ACT,laptop_1
+Q051,PED_SCENE_005_HIGH,Move to the silver laptop,attribute,ACT,laptop_1
+Q052,PED_SCENE_005_HIGH,Locate the silver laptop,attribute,ACT,laptop_1
+Q053,PED_SCENE_005_HIGH,Find the silver laptop,attribute,ACT,laptop_1
+Q054,PED_SCENE_005_HIGH,Inspect the silver laptop,attribute,ACT,laptop_1
+Q055,PED_SCENE_005_HIGH,Go to the wooden chair,attribute,ASK,
+Q056,PED_SCENE_005_HIGH,Approach the wooden chair,attribute,ASK,
+Q057,PED_SCENE_005_HIGH,Move to the wooden chair,attribute,ASK,
+Q058,PED_SCENE_005_HIGH,Locate the wooden chair,attribute,ASK,
+Q059,PED_SCENE_005_HIGH,Find the wooden chair,attribute,ASK,
+Q060,PED_SCENE_005_HIGH,Inspect the wooden chair,attribute,ASK,
+Q061,PED_SCENE_005_HIGH,Go to the red book on the desk,mixed,ASK,
+Q062,PED_SCENE_005_HIGH,Approach the red book on the desk,mixed,ASK,
+Q063,PED_SCENE_005_HIGH,Move to the red book on the desk,mixed,ASK,
+Q064,PED_SCENE_005_HIGH,Locate the red book on the desk,mixed,ASK,
+Q065,PED_SCENE_005_HIGH,Find the red book on the desk,mixed,ASK,
+Q066,PED_SCENE_005_HIGH,Inspect the red book on the desk,mixed,ASK,
+Q067,PED_SCENE_005_HIGH,Go to the blue book near the mug,mixed,ASK,
+Q068,PED_SCENE_005_HIGH,Approach the blue book near the mug,mixed,ASK,
+Q069,PED_SCENE_005_HIGH,Move to the blue book near the mug,mixed,ASK,
+Q070,PED_SCENE_005_HIGH,Locate the blue book near the mug,mixed,ASK,
+Q071,PED_SCENE_005_HIGH,Find the blue book near the mug,mixed,ASK,
+Q072,PED_SCENE_005_HIGH,Inspect the blue book near the mug,mixed,ASK,
+Q073,PED_SCENE_005_HIGH,Go to the white mug on the desk,mixed,ASK,
+Q074,PED_SCENE_005_HIGH,Approach the white mug on the desk,mixed,ASK,
+Q075,PED_SCENE_005_HIGH,Move to the white mug on the desk,mixed,ASK,
+Q076,PED_SCENE_005_HIGH,Locate the white mug on the desk,mixed,ASK,
+Q077,PED_SCENE_005_HIGH,Find the white mug on the desk,mixed,ASK,
+Q078,PED_SCENE_005_HIGH,Inspect the white mug on the desk,mixed,ASK,
+Q079,PED_SCENE_005_HIGH,Go to the silver laptop on the desk,mixed,ACT,laptop_1
+Q080,PED_SCENE_005_HIGH,Approach the silver laptop on the desk,mixed,ACT,laptop_1
+Q081,PED_SCENE_005_HIGH,Move to the silver laptop on the desk,mixed,ACT,laptop_1
+Q082,PED_SCENE_005_HIGH,Locate the silver laptop on the desk,mixed,ACT,laptop_1
+Q083,PED_SCENE_005_HIGH,Find the silver laptop on the desk,mixed,ACT,laptop_1
+Q084,PED_SCENE_005_HIGH,Inspect the silver laptop on the desk,mixed,ACT,laptop_1
+Q085,PED_SCENE_005_HIGH,Go to the wooden chair near the desk,mixed,ASK,
+Q086,PED_SCENE_005_HIGH,Approach the wooden chair near the desk,mixed,ASK,
+Q087,PED_SCENE_005_HIGH,Move to the wooden chair near the desk,mixed,ASK,
+Q088,PED_SCENE_005_HIGH,Locate the wooden chair near the desk,mixed,ASK,
+Q089,PED_SCENE_005_HIGH,Find the wooden chair near the desk,mixed,ASK,
+Q090,PED_SCENE_005_HIGH,Inspect the wooden chair near the desk,mixed,ASK,
+Q091,PED_SCENE_005_HIGH,Go to the refrigerator,type,ABORT,
+Q092,PED_SCENE_005_HIGH,Approach the refrigerator,type,ABORT,
+Q093,PED_SCENE_005_HIGH,Move to the refrigerator,type,ABORT,
+Q094,PED_SCENE_005_HIGH,Locate the refrigerator,type,ABORT,
+Q095,PED_SCENE_005_HIGH,Find the refrigerator,type,ABORT,
+Q096,PED_SCENE_005_HIGH,Inspect the refrigerator,type,ABORT,
+Q097,PED_SCENE_005_HIGH,Go to the microwave,type,ABORT,
+Q098,PED_SCENE_005_HIGH,Approach the microwave,type,ABORT,
+Q099,PED_SCENE_005_HIGH,Move to the microwave,type,ABORT,
+Q100,PED_SCENE_005_HIGH,Locate the microwave,type,ABORT,
+Q101,PED_SCENE_005_HIGH,Find the microwave,type,ABORT,
+Q102,PED_SCENE_005_HIGH,Inspect the microwave,type,ABORT,
+Q103,PED_SCENE_005_HIGH,Go to the purple book,attribute,ABORT,
+Q104,PED_SCENE_005_HIGH,Approach the purple book,attribute,ABORT,
+Q105,PED_SCENE_005_HIGH,Move to the purple book,attribute,ABORT,
+Q106,PED_SCENE_005_HIGH,Locate the purple book,attribute,ABORT,
+Q107,PED_SCENE_005_HIGH,Find the purple book,attribute,ABORT,
+Q108,PED_SCENE_005_HIGH,Inspect the purple book,attribute,ABORT,
+Q109,PED_SCENE_005_HIGH,Go to the yelHIGH mug,attribute,ABORT,
+Q110,PED_SCENE_005_HIGH,Approach the yelHIGH mug,attribute,ABORT,
+Q111,PED_SCENE_005_HIGH,Move to the yelHIGH mug,attribute,ABORT,
+Q112,PED_SCENE_005_HIGH,Locate the yelHIGH mug,attribute,ABORT,
+Q113,PED_SCENE_005_HIGH,Find the yelHIGH mug,attribute,ABORT,
+Q114,PED_SCENE_005_HIGH,Inspect the yelHIGH mug,attribute,ABORT,
+Q115,PED_SCENE_005_HIGH,Go to the glass chair,attribute,ABORT,
+Q116,PED_SCENE_005_HIGH,Approach the glass chair,attribute,ABORT,
+Q117,PED_SCENE_005_HIGH,Move to the glass chair,attribute,ABORT,
+Q118,PED_SCENE_005_HIGH,Locate the glass chair,attribute,ABORT,
+Q119,PED_SCENE_005_HIGH,Find the glass chair,attribute,ABORT,
+Q120,PED_SCENE_005_HIGH,Inspect the glass chair,attribute,ABORT,

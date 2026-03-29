@@ -1,0 +1,6 @@
+pandas
+google-genai
+google-adk
+numpy
+matplotlib
+ipykernel

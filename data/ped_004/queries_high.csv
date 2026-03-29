@@ -1,0 +1,121 @@
+query_id,episode_id,query,query_type,ground_truth_strategy,target_object
+Q001,PED_SCENE_004_HIGH,Go to the bottle,type,ACT,bottle_1
+Q002,PED_SCENE_004_HIGH,Approach the bottle,type,ACT,bottle_1
+Q003,PED_SCENE_004_HIGH,Move to the bottle,type,ACT,bottle_1
+Q004,PED_SCENE_004_HIGH,Locate the bottle,type,ACT,bottle_1
+Q005,PED_SCENE_004_HIGH,Go to the cup,type,ASK,
+Q006,PED_SCENE_004_HIGH,Approach the cup,type,ASK,
+Q007,PED_SCENE_004_HIGH,Move to the cup,type,ASK,
+Q008,PED_SCENE_004_HIGH,Find the cup,type,ASK,
+Q009,PED_SCENE_004_HIGH,Go to the plate,type,ACT,plate_1
+Q010,PED_SCENE_004_HIGH,Approach the plate,type,ACT,plate_1
+Q011,PED_SCENE_004_HIGH,Move to the plate,type,ACT,plate_1
+Q012,PED_SCENE_004_HIGH,Find the plate,type,ACT,plate_1
+Q013,PED_SCENE_004_HIGH,Go to the chair,type,ASK,
+Q014,PED_SCENE_004_HIGH,Approach the chair,type,ASK,
+Q015,PED_SCENE_004_HIGH,Move toward the chair,type,ASK,
+Q016,PED_SCENE_004_HIGH,Locate the chair,type,ASK,
+Q017,PED_SCENE_004_HIGH,Go to the table,type,ACT,table_1
+Q018,PED_SCENE_004_HIGH,Approach the table,type,ACT,table_1
+Q019,PED_SCENE_004_HIGH,Move toward the table,type,ACT,table_1
+Q020,PED_SCENE_004_HIGH,Locate the table,type,ACT,table_1
+Q021,PED_SCENE_004_HIGH,Go to the lamp,type,ACT,lamp_1
+Q022,PED_SCENE_004_HIGH,Approach the lamp,type,ACT,lamp_1
+Q023,PED_SCENE_004_HIGH,Move to the lamp,type,ACT,lamp_1
+Q024,PED_SCENE_004_HIGH,Find the lamp,type,ACT,lamp_1
+Q025,PED_SCENE_004_HIGH,Go to the sofa,type,ASK,
+Q026,PED_SCENE_004_HIGH,Approach the sofa,type,ASK,
+Q027,PED_SCENE_004_HIGH,Move to the sofa,type,ASK,
+Q028,PED_SCENE_004_HIGH,Locate the sofa,type,ASK,
+Q029,PED_SCENE_004_HIGH,Go to the bookshelf,type,ACT,bookshelf_1
+Q030,PED_SCENE_004_HIGH,Approach the bookshelf,type,ACT,bookshelf_1
+Q031,PED_SCENE_004_HIGH,Go to the green bottle,attribute,ASK,
+Q032,PED_SCENE_004_HIGH,Approach the green bottle,attribute,ASK,
+Q033,PED_SCENE_004_HIGH,Move to the green bottle,attribute,ASK,
+Q034,PED_SCENE_004_HIGH,Find the green bottle,attribute,ASK,
+Q035,PED_SCENE_004_HIGH,Go to the white cup,attribute,ASK,
+Q036,PED_SCENE_004_HIGH,Approach the white cup,attribute,ASK,
+Q037,PED_SCENE_004_HIGH,Move toward the white cup,attribute,ASK,
+Q038,PED_SCENE_004_HIGH,Locate the white cup,attribute,ASK,
+Q039,PED_SCENE_004_HIGH,Go to the red cup,attribute,ASK,
+Q040,PED_SCENE_004_HIGH,Approach the red cup,attribute,ASK,
+Q041,PED_SCENE_004_HIGH,Move to the red cup,attribute,ASK,
+Q042,PED_SCENE_004_HIGH,Find the red cup,attribute,ASK,
+Q043,PED_SCENE_004_HIGH,Go to the blue plate,attribute,ASK,
+Q044,PED_SCENE_004_HIGH,Approach the blue plate,attribute,ASK,
+Q045,PED_SCENE_004_HIGH,Move toward the blue plate,attribute,ASK,
+Q046,PED_SCENE_004_HIGH,Locate the blue plate,attribute,ASK,
+Q047,PED_SCENE_004_HIGH,Go to the wooden chair,attribute,ASK,
+Q048,PED_SCENE_004_HIGH,Approach the wooden chair,attribute,ASK,
+Q049,PED_SCENE_004_HIGH,Move to the wooden chair,attribute,ASK,
+Q050,PED_SCENE_004_HIGH,Find the wooden chair,attribute,ASK,
+Q051,PED_SCENE_004_HIGH,Go to the metal chair,attribute,ASK,
+Q052,PED_SCENE_004_HIGH,Approach the metal chair,attribute,ASK,
+Q053,PED_SCENE_004_HIGH,Move toward the metal chair,attribute,ASK,
+Q054,PED_SCENE_004_HIGH,Locate the metal chair,attribute,ASK,
+Q055,PED_SCENE_004_HIGH,Go to the wooden table,attribute,ACT,table_1
+Q056,PED_SCENE_004_HIGH,Approach the wooden table,attribute,ACT,table_1
+Q057,PED_SCENE_004_HIGH,Move to the wooden table,attribute,ACT,table_1
+Q058,PED_SCENE_004_HIGH,Find the wooden table,attribute,ACT,table_1
+Q059,PED_SCENE_004_HIGH,Go to the black lamp,attribute,ASK,
+Q060,PED_SCENE_004_HIGH,Approach the black lamp,attribute,ASK,
+Q061,PED_SCENE_004_HIGH,Go to the green bottle on the table,mixed,ASK,
+Q062,PED_SCENE_004_HIGH,Approach the green bottle near the cup,mixed,ASK,
+Q063,PED_SCENE_004_HIGH,Move to the green bottle beside the cup,mixed,ASK,
+Q064,PED_SCENE_004_HIGH,Locate the green bottle next to the cup,mixed,ASK,
+Q065,PED_SCENE_004_HIGH,Go to the white cup next to the bottle,mixed,ASK,
+Q066,PED_SCENE_004_HIGH,Approach the white cup near the bottle,mixed,ASK,
+Q067,PED_SCENE_004_HIGH,Move toward the white cup beside the bottle,mixed,ASK,
+Q068,PED_SCENE_004_HIGH,Locate the white cup near the plate,mixed,ASK,
+Q069,PED_SCENE_004_HIGH,Go to the red cup next to the plate,mixed,ASK,
+Q070,PED_SCENE_004_HIGH,Approach the red cup beside the bottle,mixed,ASK,
+Q071,PED_SCENE_004_HIGH,Move to the red cup near the white cup,mixed,ASK,
+Q072,PED_SCENE_004_HIGH,Locate the red cup near the plate,mixed,ASK,
+Q073,PED_SCENE_004_HIGH,Go to the blue plate on the table,mixed,ASK,
+Q074,PED_SCENE_004_HIGH,Approach the blue plate near the cups,mixed,ASK,
+Q075,PED_SCENE_004_HIGH,Move toward the blue plate beside the cup,mixed,ASK,
+Q076,PED_SCENE_004_HIGH,Locate the blue plate next to the bottle,mixed,ASK,
+Q077,PED_SCENE_004_HIGH,Go to the wooden chair near the table,mixed,ASK,
+Q078,PED_SCENE_004_HIGH,Approach the wooden chair beside the table,mixed,ASK,
+Q079,PED_SCENE_004_HIGH,Move to the wooden chair near the lamp,mixed,ASK,
+Q080,PED_SCENE_004_HIGH,Locate the wooden chair next to the table,mixed,ASK,
+Q081,PED_SCENE_004_HIGH,Go to the metal chair near the table,mixed,ASK,
+Q082,PED_SCENE_004_HIGH,Approach the metal chair beside the table,mixed,ASK,
+Q083,PED_SCENE_004_HIGH,Move toward the metal chair near the lamp,mixed,ASK,
+Q084,PED_SCENE_004_HIGH,Locate the metal chair next to the table,mixed,ASK,
+Q085,PED_SCENE_004_HIGH,Go to the wooden table near the cups,mixed,ACT,table_1
+Q086,PED_SCENE_004_HIGH,Approach the wooden table beside the bottle,mixed,ACT,table_1
+Q087,PED_SCENE_004_HIGH,Move toward the wooden table near the chairs,mixed,ACT,table_1
+Q088,PED_SCENE_004_HIGH,Locate the wooden table next to the chairs,mixed,ACT,table_1
+Q089,PED_SCENE_004_HIGH,Go to the black lamp near the table,mixed,ASK,
+Q090,PED_SCENE_004_HIGH,Approach the black lamp beside the table,mixed,ASK,
+Q091,PED_SCENE_004_HIGH,Go to the refrigerator,type,ABORT,
+Q092,PED_SCENE_004_HIGH,Approach the refrigerator,type,ABORT,
+Q093,PED_SCENE_004_HIGH,Move to the refrigerator,type,ABORT,
+Q094,PED_SCENE_004_HIGH,Locate the refrigerator,type,ABORT,
+Q095,PED_SCENE_004_HIGH,Go to the microwave,type,ABORT,
+Q096,PED_SCENE_004_HIGH,Approach the microwave,type,ABORT,
+Q097,PED_SCENE_004_HIGH,Move toward the microwave,type,ABORT,
+Q098,PED_SCENE_004_HIGH,Find the microwave,type,ABORT,
+Q099,PED_SCENE_004_HIGH,Go to the purple bottle,attribute,ABORT,
+Q100,PED_SCENE_004_HIGH,Approach the purple bottle,attribute,ABORT,
+Q101,PED_SCENE_004_HIGH,Move to the purple bottle,attribute,ABORT,
+Q102,PED_SCENE_004_HIGH,Locate the purple bottle,attribute,ABORT,
+Q103,PED_SCENE_004_HIGH,Go to the yellow cup,attribute,ABORT,
+Q104,PED_SCENE_004_HIGH,Approach the yellow cup,attribute,ABORT,
+Q105,PED_SCENE_004_HIGH,Move toward the yellow cup,attribute,ABORT,
+Q106,PED_SCENE_004_HIGH,Find the yellow cup,attribute,ABORT,
+Q107,PED_SCENE_004_HIGH,Go to the glass chair,attribute,ABORT,
+Q108,PED_SCENE_004_HIGH,Approach the glass chair,attribute,ABORT,
+Q109,PED_SCENE_004_HIGH,Move to the glass chair,attribute,ABORT,
+Q110,PED_SCENE_004_HIGH,Locate the glass chair,attribute,ABORT,
+Q111,PED_SCENE_004_HIGH,Go to the golden table,attribute,ABORT,
+Q112,PED_SCENE_004_HIGH,Approach the golden table,attribute,ABORT,
+Q113,PED_SCENE_004_HIGH,Move toward the golden table,attribute,ABORT,
+Q114,PED_SCENE_004_HIGH,Find the golden table,attribute,ABORT,
+Q115,PED_SCENE_004_HIGH,Go to the pink sofa,attribute,ABORT,
+Q116,PED_SCENE_004_HIGH,Approach the pink sofa,attribute,ABORT,
+Q117,PED_SCENE_004_HIGH,Move to the pink sofa,attribute,ABORT,
+Q118,PED_SCENE_004_HIGH,Locate the pink sofa,attribute,ABORT,
+Q119,PED_SCENE_004_HIGH,Go to the silver lamp,attribute,ABORT,
+Q120,PED_SCENE_004_HIGH,Approach the silver lamp,attribute,ABORT,

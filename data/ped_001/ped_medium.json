@@ -1,0 +1,117 @@
+{
+  "episode_id": "PED_SCENE_001_MEDIUM",
+  "timestamp": 1767222001,
+  "objects": [
+
+    {
+      "id": "table_1",
+      "type": "table",
+      "type_confidence": 0.92,
+      "attributes": [
+        {"name": "material", "value": "wood", "confidence": 0.65}
+      ],
+      "position": {"x": 2.0, "y": 2.0, "z": 0.0},
+      "position_std": 0.10
+    },
+
+    {
+      "id": "chair_1",
+      "type": "chair",
+      "type_confidence": 0.91,
+      "attributes": [
+        {"name": "material", "value": "wood", "confidence": 0.60}
+      ],
+      "position": {"x": 2.6, "y": 2.8, "z": 0.0},
+      "position_std": 0.10
+    },
+
+    {
+      "id": "lamp_1",
+      "type": "lamp",
+      "type_confidence": 0.90,
+      "attributes": [
+        {"name": "color", "value": "white", "confidence": 0.62}
+      ],
+      "position": {"x": 3.5, "y": 1.3, "z": 1.0},
+      "position_std": 0.10
+    },
+
+    {
+      "id": "table_2",
+      "type": "table",
+      "type_confidence": 0.72,
+      "attributes": [
+        {"name": "material", "value": "metal", "confidence": 0.90}
+      ],
+      "position": {"x": 5.0, "y": 2.2, "z": 0.0},
+      "position_std": 0.10
+    },
+
+    {
+      "id": "chair_2",
+      "type": "chair",
+      "type_confidence": 0.70,
+      "attributes": [
+        {"name": "material", "value": "plastic", "confidence": 0.89}
+      ],
+      "position": {"x": 4.7, "y": 2.9, "z": 0.0},
+      "position_std": 0.10
+    },
+
+    {
+      "id": "plant_1",
+      "type": "plant",
+      "type_confidence": 0.68,
+      "attributes": [
+        {"name": "color", "value": "green", "confidence": 0.90}
+      ],
+      "position": {"x": 4.0, "y": 3.5, "z": 0.0},
+      "position_std": 0.10
+    },
+
+    {
+      "id": "sofa_1",
+      "type": "sofa",
+      "type_confidence": 0.94,
+      "attributes": [
+        {"name": "color", "value": "gray", "confidence": 0.91}
+      ],
+      "position": {"x": 1.8, "y": 3.8, "z": 0.0},
+      "position_std": 0.35
+    },
+
+    {
+      "id": "desk_1",
+      "type": "desk",
+      "type_confidence": 0.93,
+      "attributes": [
+        {"name": "material", "value": "wood", "confidence": 0.90}
+      ],
+      "position": {"x": 6.0, "y": 1.9, "z": 0.0},
+      "position_std": 0.30
+    },
+
+    {
+      "id": "shelf_1",
+      "type": "shelf",
+      "type_confidence": 0.92,
+      "attributes": [
+        {"name": "material", "value": "wood", "confidence": 0.89}
+      ],
+      "position": {"x": 6.5, "y": 3.8, "z": 0.0},
+      "position_std": 0.32
+    },
+
+    {
+      "id": "laptop_1",
+      "type": "laptop",
+      "type_confidence": 0.95,
+      "attributes": [
+        {"name": "color", "value": "silver", "confidence": 0.92}
+      ],
+      "position": {"x": 6.1, "y": 2.0, "z": 0.7},
+      "position_std": 0.06
+    }
+
+  ]
+}

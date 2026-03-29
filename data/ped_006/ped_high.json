@@ -1,0 +1,117 @@
+{
+  "episode_id": "PED_SCENE_006_HIGH",
+  "timestamp": 1767224800,
+  "objects": [
+
+    {
+      "id": "banana_1",
+      "type": "banana",
+      "type_confidence": 0.96,
+      "attributes": [
+        {"name": "color", "value": "yellow", "confidence": 0.42}
+      ],
+      "position": {"x": 2.1, "y": 1.8, "z": 0.9},
+      "position_std": 0.05
+    },
+
+    {
+      "id": "apple_1",
+      "type": "apple",
+      "type_confidence": 0.95,
+      "attributes": [
+        {"name": "color", "value": "red", "confidence": 0.91}
+      ],
+      "position": {"x": 2.3, "y": 1.9, "z": 0.9},
+      "position_std": 0.05
+    },
+
+    {
+      "id": "bowl_1",
+      "type": "bowl",
+      "type_confidence": 0.96,
+      "attributes": [
+        {"name": "color", "value": "white", "confidence": 0.44}
+      ],
+      "position": {"x": 2.5, "y": 1.9, "z": 0.9},
+      "position_std": 0.06
+    },
+
+    {
+      "id": "bottle_2",
+      "type": "bottle",
+      "type_confidence": 0.43,
+      "attributes": [
+        {"name": "color", "value": "blue", "confidence": 0.93}
+      ],
+      "position": {"x": 2.8, "y": 2.0, "z": 0.9},
+      "position_std": 0.05
+    },
+
+    {
+      "id": "table_2",
+      "type": "table",
+      "type_confidence": 0.96,
+      "attributes": [
+        {"name": "material", "value": "wood", "confidence": 0.91}
+      ],
+      "position": {"x": 2.5, "y": 2.1, "z": 0.0},
+      "position_std": 0.07
+    },
+
+    {
+      "id": "chair_5",
+      "type": "chair",
+      "type_confidence": 0.95,
+      "attributes": [
+        {"name": "material", "value": "wood", "confidence": 0.90}
+      ],
+      "position": {"x": 1.7, "y": 2.8, "z": 0.0},
+      "position_std": 0.48
+    },
+
+    {
+      "id": "chair_6",
+      "type": "chair",
+      "type_confidence": 0.41,
+      "attributes": [
+        {"name": "material", "value": "metal", "confidence": 0.89}
+      ],
+      "position": {"x": 3.3, "y": 2.8, "z": 0.0},
+      "position_std": 0.08
+    },
+
+    {
+      "id": "lamp_2",
+      "type": "lamp",
+      "type_confidence": 0.95,
+      "attributes": [
+        {"name": "color", "value": "black", "confidence": 0.39}
+      ],
+      "position": {"x": 2.2, "y": 1.5, "z": 1.2},
+      "position_std": 0.05
+    },
+
+    {
+      "id": "drawer_2",
+      "type": "drawer",
+      "type_confidence": 0.94,
+      "attributes": [
+        {"name": "color", "value": "white", "confidence": 0.89}
+      ],
+      "position": {"x": 4.0, "y": 2.1, "z": 0.0},
+      "position_std": 0.46
+    },
+
+    {
+      "id": "plant_2",
+      "type": "plant",
+      "type_confidence": 0.45,
+      "attributes": [
+        {"name": "color", "value": "green", "confidence": 0.91}
+      ],
+      "position": {"x": 4.6, "y": 2.5, "z": 0.8},
+      "position_std": 0.06
+    }
+
+  ]
+}

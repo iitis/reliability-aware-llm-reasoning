@@ -1,0 +1,117 @@
+{
+  "episode_id": "PED_SCENE_004_LOW",
+  "timestamp": 1767222145,
+  "objects": [
+
+    {
+      "id": "bottle_1",
+      "type": "bottle",
+      "type_confidence": 0.96,
+      "attributes": [
+        {"name": "color", "value": "green", "confidence": 0.92}
+      ],
+      "position": {"x": 2.2, "y": 2.1, "z": 0.9},
+      "position_std": 0.05
+    },
+
+    {
+      "id": "cup_1",
+      "type": "cup",
+      "type_confidence": 0.95,
+      "attributes": [
+        {"name": "color", "value": "white", "confidence": 0.91}
+      ],
+      "position": {"x": 2.4, "y": 2.1, "z": 0.9},
+      "position_std": 0.05
+    },
+
+    {
+      "id": "cup_2",
+      "type": "cup",
+      "type_confidence": 0.94,
+      "attributes": [
+        {"name": "color", "value": "red", "confidence": 0.90}
+      ],
+      "position": {"x": 2.7, "y": 2.2, "z": 0.9},
+      "position_std": 0.06
+    },
+
+    {
+      "id": "plate_1",
+      "type": "plate",
+      "type_confidence": 0.97,
+      "attributes": [
+        {"name": "color", "value": "blue", "confidence": 0.93}
+      ],
+      "position": {"x": 2.9, "y": 2.1, "z": 0.9},
+      "position_std": 0.05
+    },
+
+    {
+      "id": "chair_1",
+      "type": "chair",
+      "type_confidence": 0.95,
+      "attributes": [
+        {"name": "material", "value": "wood", "confidence": 0.91}
+      ],
+      "position": {"x": 1.7, "y": 2.8, "z": 0.0},
+      "position_std": 0.07
+    },
+
+    {
+      "id": "chair_2",
+      "type": "chair",
+      "type_confidence": 0.94,
+      "attributes": [
+        {"name": "material", "value": "metal", "confidence": 0.90}
+      ],
+      "position": {"x": 3.2, "y": 2.8, "z": 0.0},
+      "position_std": 0.07
+    },
+
+    {
+      "id": "table_1",
+      "type": "table",
+      "type_confidence": 0.97,
+      "attributes": [
+        {"name": "material", "value": "wood", "confidence": 0.93}
+      ],
+      "position": {"x": 2.5, "y": 2.2, "z": 0.0},
+      "position_std": 0.06
+    },
+
+    {
+      "id": "lamp_1",
+      "type": "lamp",
+      "type_confidence": 0.95,
+      "attributes": [
+        {"name": "color", "value": "black", "confidence": 0.92}
+      ],
+      "position": {"x": 2.0, "y": 1.6, "z": 1.2},
+      "position_std": 0.05
+    },
+
+    {
+      "id": "sofa_1",
+      "type": "sofa",
+      "type_confidence": 0.96,
+      "attributes": [
+        {"name": "color", "value": "gray", "confidence": 0.92}
+      ],
+      "position": {"x": 1.5, "y": 4.0, "z": 0.0},
+      "position_std": 0.07
+    },
+
+    {
+      "id": "bookshelf_1",
+      "type": "bookshelf",
+      "type_confidence": 0.96,
+      "attributes": [
+        {"name": "color", "value": "brown", "confidence": 0.91}
+      ],
+      "position": {"x": 4.5, "y": 3.5, "z": 0.0},
+      "position_std": 0.06
+    }
+
+  ]
+}

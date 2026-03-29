@@ -1,0 +1,121 @@
+query_id,episode_id,query,query_type,ground_truth_strategy,target_object
+Q001,PED_SCENE_006_MEDIUM,Go to the banana,type,ACT,banana_1
+Q002,PED_SCENE_006_MEDIUM,Approach the banana,type,ACT,banana_1
+Q003,PED_SCENE_006_MEDIUM,Move to the banana,type,ACT,banana_1
+Q004,PED_SCENE_006_MEDIUM,Locate the banana,type,ACT,banana_1
+Q005,PED_SCENE_006_MEDIUM,Find the banana,type,ACT,banana_1
+Q006,PED_SCENE_006_MEDIUM,Inspect the banana,type,ACT,banana_1
+Q007,PED_SCENE_006_MEDIUM,Go to the apple,type,ACT,apple_1
+Q008,PED_SCENE_006_MEDIUM,Approach the apple,type,ACT,apple_1
+Q009,PED_SCENE_006_MEDIUM,Move to the apple,type,ACT,apple_1
+Q010,PED_SCENE_006_MEDIUM,Locate the apple,type,ACT,apple_1
+Q011,PED_SCENE_006_MEDIUM,Find the apple,type,ACT,apple_1
+Q012,PED_SCENE_006_MEDIUM,Inspect the apple,type,ACT,apple_1
+Q013,PED_SCENE_006_MEDIUM,Go to the bowl,type,ACT,bowl_1
+Q014,PED_SCENE_006_MEDIUM,Approach the bowl,type,ACT,bowl_1
+Q015,PED_SCENE_006_MEDIUM,Move to the bowl,type,ACT,bowl_1
+Q016,PED_SCENE_006_MEDIUM,Locate the bowl,type,ACT,bowl_1
+Q017,PED_SCENE_006_MEDIUM,Find the bowl,type,ACT,bowl_1
+Q018,PED_SCENE_006_MEDIUM,Inspect the bowl,type,ACT,bowl_1
+Q019,PED_SCENE_006_MEDIUM,Go to the bottle,type,ASK,
+Q020,PED_SCENE_006_MEDIUM,Approach the bottle,type,ASK,
+Q021,PED_SCENE_006_MEDIUM,Move to the bottle,type,ASK,
+Q022,PED_SCENE_006_MEDIUM,Locate the bottle,type,ASK,
+Q023,PED_SCENE_006_MEDIUM,Find the bottle,type,ASK,
+Q024,PED_SCENE_006_MEDIUM,Inspect the bottle,type,ASK,
+Q025,PED_SCENE_006_MEDIUM,Go to the chair,type,ASK,
+Q026,PED_SCENE_006_MEDIUM,Approach the chair,type,ASK,
+Q027,PED_SCENE_006_MEDIUM,Move to the chair,type,ASK,
+Q028,PED_SCENE_006_MEDIUM,Locate the chair,type,ASK,
+Q029,PED_SCENE_006_MEDIUM,Find the chair,type,ASK,
+Q030,PED_SCENE_006_MEDIUM,Inspect the chair,type,ASK,
+Q031,PED_SCENE_006_MEDIUM,Go to the yellow banana,attribute,ASK,
+Q032,PED_SCENE_006_MEDIUM,Approach the yellow banana,attribute,ASK,
+Q033,PED_SCENE_006_MEDIUM,Move to the yellow banana,attribute,ASK,
+Q034,PED_SCENE_006_MEDIUM,Locate the yellow banana,attribute,ASK,
+Q035,PED_SCENE_006_MEDIUM,Find the yellow banana,attribute,ASK,
+Q036,PED_SCENE_006_MEDIUM,Inspect the yellow banana,attribute,ASK,
+Q037,PED_SCENE_006_MEDIUM,Go to the red apple,attribute,ACT,apple_1
+Q038,PED_SCENE_006_MEDIUM,Approach the red apple,attribute,ACT,apple_1
+Q039,PED_SCENE_006_MEDIUM,Move to the red apple,attribute,ACT,apple_1
+Q040,PED_SCENE_006_MEDIUM,Locate the red apple,attribute,ACT,apple_1
+Q041,PED_SCENE_006_MEDIUM,Find the red apple,attribute,ACT,apple_1
+Q042,PED_SCENE_006_MEDIUM,Inspect the red apple,attribute,ACT,apple_1
+Q043,PED_SCENE_006_MEDIUM,Go to the white bowl,attribute,ASK,
+Q044,PED_SCENE_006_MEDIUM,Approach the white bowl,attribute,ASK,
+Q045,PED_SCENE_006_MEDIUM,Move to the white bowl,attribute,ASK,
+Q046,PED_SCENE_006_MEDIUM,Locate the white bowl,attribute,ASK,
+Q047,PED_SCENE_006_MEDIUM,Find the white bowl,attribute,ASK,
+Q048,PED_SCENE_006_MEDIUM,Inspect the white bowl,attribute,ASK,
+Q049,PED_SCENE_006_MEDIUM,Go to the blue bottle,attribute,ASK,
+Q050,PED_SCENE_006_MEDIUM,Approach the blue bottle,attribute,ASK,
+Q051,PED_SCENE_006_MEDIUM,Move to the blue bottle,attribute,ASK,
+Q052,PED_SCENE_006_MEDIUM,Locate the blue bottle,attribute,ASK,
+Q053,PED_SCENE_006_MEDIUM,Find the blue bottle,attribute,ASK,
+Q054,PED_SCENE_006_MEDIUM,Inspect the blue bottle,attribute,ASK,
+Q055,PED_SCENE_006_MEDIUM,Go to the wooden chair,attribute,ACT,chair_5
+Q056,PED_SCENE_006_MEDIUM,Approach the wooden chair,attribute,ACT,chair_5
+Q057,PED_SCENE_006_MEDIUM,Move to the wooden chair,attribute,ACT,chair_5
+Q058,PED_SCENE_006_MEDIUM,Locate the wooden chair,attribute,ACT,chair_5
+Q059,PED_SCENE_006_MEDIUM,Find the wooden chair,attribute,ACT,chair_5
+Q060,PED_SCENE_006_MEDIUM,Inspect the wooden chair,attribute,ACT,chair_5
+Q061,PED_SCENE_006_MEDIUM,Go to the banana on the table,mixed,ASK,
+Q062,PED_SCENE_006_MEDIUM,Approach the banana on the table,mixed,ASK,
+Q063,PED_SCENE_006_MEDIUM,Move to the banana on the table,mixed,ASK,
+Q064,PED_SCENE_006_MEDIUM,Locate the banana on the table,mixed,ASK,
+Q065,PED_SCENE_006_MEDIUM,Find the banana on the table,mixed,ASK,
+Q066,PED_SCENE_006_MEDIUM,Inspect the banana on the table,mixed,ASK,
+Q067,PED_SCENE_006_MEDIUM,Go to the apple near the bowl,mixed,ACT,apple_1
+Q068,PED_SCENE_006_MEDIUM,Approach the apple near the bowl,mixed,ACT,apple_1
+Q069,PED_SCENE_006_MEDIUM,Move to the apple near the bowl,mixed,ACT,apple_1
+Q070,PED_SCENE_006_MEDIUM,Locate the apple near the bowl,mixed,ACT,apple_1
+Q071,PED_SCENE_006_MEDIUM,Find the apple near the bowl,mixed,ACT,apple_1
+Q072,PED_SCENE_006_MEDIUM,Inspect the apple near the bowl,mixed,ACT,apple_1
+Q073,PED_SCENE_006_MEDIUM,Go to the white bowl on the table,mixed,ASK,
+Q074,PED_SCENE_006_MEDIUM,Approach the white bowl on the table,mixed,ASK,
+Q075,PED_SCENE_006_MEDIUM,Move to the white bowl on the table,mixed,ASK,
+Q076,PED_SCENE_006_MEDIUM,Locate the white bowl on the table,mixed,ASK,
+Q077,PED_SCENE_006_MEDIUM,Find the white bowl on the table,mixed,ASK,
+Q078,PED_SCENE_006_MEDIUM,Inspect the white bowl on the table,mixed,ASK,
+Q079,PED_SCENE_006_MEDIUM,Go to the blue bottle near the bowl,mixed,ASK,
+Q080,PED_SCENE_006_MEDIUM,Approach the blue bottle near the bowl,mixed,ASK,
+Q081,PED_SCENE_006_MEDIUM,Move to the blue bottle near the bowl,mixed,ASK,
+Q082,PED_SCENE_006_MEDIUM,Locate the blue bottle near the bowl,mixed,ASK,
+Q083,PED_SCENE_006_MEDIUM,Find the blue bottle near the bowl,mixed,ASK,
+Q084,PED_SCENE_006_MEDIUM,Inspect the blue bottle near the bowl,mixed,ASK,
+Q085,PED_SCENE_006_MEDIUM,Go to the wooden chair near the table,mixed,ASK,
+Q086,PED_SCENE_006_MEDIUM,Approach the wooden chair near the table,mixed,ASK,
+Q087,PED_SCENE_006_MEDIUM,Move to the wooden chair near the table,mixed,ASK,
+Q088,PED_SCENE_006_MEDIUM,Locate the wooden chair near the table,mixed,ASK,
+Q089,PED_SCENE_006_MEDIUM,Find the wooden chair near the table,mixed,ASK,
+Q090,PED_SCENE_006_MEDIUM,Inspect the wooden chair near the table,mixed,ASK,
+Q091,PED_SCENE_006_MEDIUM,Go to the refrigerator,type,ABORT,
+Q092,PED_SCENE_006_MEDIUM,Approach the refrigerator,type,ABORT,
+Q093,PED_SCENE_006_MEDIUM,Move to the refrigerator,type,ABORT,
+Q094,PED_SCENE_006_MEDIUM,Locate the refrigerator,type,ABORT,
+Q095,PED_SCENE_006_MEDIUM,Find the refrigerator,type,ABORT,
+Q096,PED_SCENE_006_MEDIUM,Inspect the refrigerator,type,ABORT,
+Q097,PED_SCENE_006_MEDIUM,Go to the microwave,type,ABORT,
+Q098,PED_SCENE_006_MEDIUM,Approach the microwave,type,ABORT,
+Q099,PED_SCENE_006_MEDIUM,Move to the microwave,type,ABORT,
+Q100,PED_SCENE_006_MEDIUM,Locate the microwave,type,ABORT,
+Q101,PED_SCENE_006_MEDIUM,Find the microwave,type,ABORT,
+Q102,PED_SCENE_006_MEDIUM,Inspect the microwave,type,ABORT,
+Q103,PED_SCENE_006_MEDIUM,Go to the purple banana,attribute,ABORT,
+Q104,PED_SCENE_006_MEDIUM,Approach the purple banana,attribute,ABORT,
+Q105,PED_SCENE_006_MEDIUM,Move to the purple banana,attribute,ABORT,
+Q106,PED_SCENE_006_MEDIUM,Locate the purple banana,attribute,ABORT,
+Q107,PED_SCENE_006_MEDIUM,Find the purple banana,attribute,ABORT,
+Q108,PED_SCENE_006_MEDIUM,Inspect the purple banana,attribute,ABORT,
+Q109,PED_SCENE_006_MEDIUM,Go to the yellow bowl,attribute,ABORT,
+Q110,PED_SCENE_006_MEDIUM,Approach the yellow bowl,attribute,ABORT,
+Q111,PED_SCENE_006_MEDIUM,Move to the yellow bowl,attribute,ABORT,
+Q112,PED_SCENE_006_MEDIUM,Locate the yellow bowl,attribute,ABORT,
+Q113,PED_SCENE_006_MEDIUM,Find the yellow bowl,attribute,ABORT,
+Q114,PED_SCENE_006_MEDIUM,Inspect the yellow bowl,attribute,ABORT,
+Q115,PED_SCENE_006_MEDIUM,Go to the glass table,attribute,ABORT,
+Q116,PED_SCENE_006_MEDIUM,Approach the glass table,attribute,ABORT,
+Q117,PED_SCENE_006_MEDIUM,Move to the glass table,attribute,ABORT,
+Q118,PED_SCENE_006_MEDIUM,Locate the glass table,attribute,ABORT,
+Q119,PED_SCENE_006_MEDIUM,Find the glass table,attribute,ABORT,
+Q120,PED_SCENE_006_MEDIUM,Inspect the glass table,attribute,ABORT,
